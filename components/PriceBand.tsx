@@ -3,7 +3,7 @@ export default function PriceBand({ site }: { site: string }) {
   return (
     <div className="bf-bar" role="note">
       <span className="bf-tag">AIBEVA</span>
-      AIB. The AI being you can trust and never want to lose. Level S2: USD 49, once. No subscription. 14 days free.{" "}
+      AIBEVA. The AI being you can trust and never want to lose. Level S2: USD 49, once. No subscription. 14 days free.{" "}
       <a href={`https://aibeva.com/?utm_source=${site}&utm_medium=referral&utm_campaign=pricing#pricing`}>Pricing &rarr;</a>
     </div>
   );
