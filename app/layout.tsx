@@ -3,7 +3,7 @@ import { Analytics } from "@vercel/analytics/next";
 import Consent from "@/components/Consent";
 import { SITE } from "@/lib/site";
 import "./globals.css";
-import BlackFridayBand from "@/components/BlackFridayBand";
+import PriceBand from "@/components/PriceBand";
 
 // No web fonts: system stack (Segoe UI Variable on Windows), as on aibeva.com.
 
@@ -87,7 +87,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       </head>
       <body className="font-sans">
-        <BlackFridayBand />
+        <PriceBand site="aibguardian.info" />
         {children}
         <Consent />
         <Analytics />
